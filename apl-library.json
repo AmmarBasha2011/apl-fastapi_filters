@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_filters",
+  "package": "fastapi-filters",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_filters — مكتبة fastapi_filters للغة APL للغة APL",
+  "description": "مكتبة fastapi_filters للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_filters.",
+  "entry": "fastapi_filters_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-filters"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_filters"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_filters"
+}
