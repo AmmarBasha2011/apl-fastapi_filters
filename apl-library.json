@@ -2,7 +2,7 @@
   "name": "fastapi_filters",
   "package": "fastapi-filters",
   "version": "1.0.0",
-  "title": "مكتبة fastapi_filters — مكتبة fastapi_filters للغة APL للغة APL",
+  "title": "مكتبة fastapi_filters للغة APL",
   "description": "مكتبة fastapi_filters للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_filters.",
   "entry": "fastapi_filters_funcs.py",
   "license": "PSF-2.0",
